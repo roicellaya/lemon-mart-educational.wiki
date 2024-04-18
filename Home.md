@@ -6,7 +6,6 @@ Here are some design artifacts devised during brainstorming sessions:
 
 # Design Artifacts
 
-***
 1. User Roles
 
 * Unauthenticated, can login to the system
