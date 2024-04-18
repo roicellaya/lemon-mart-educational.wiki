@@ -12,3 +12,7 @@ Here are some design artifacts devised during brainstorming sessions:
 * Cashier, checks out customers buying good on the POS system,
 * Clerk, adds new items to inventory and can view inventory to take stock,
 * Manager, can access all system functionality, manager system users and lookup receipts.
+
+2. Site Map - https://github.com/roicellaya/lemon-mart-educational/wiki/Site-Maps
+3. Entity Model - https://github.com/roicellaya/lemon-mart-educational/wiki/Entity-Model
+4. https://github.com/roicellaya/lemon-mart-educational/wiki/Mock-Ups
