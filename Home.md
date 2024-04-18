@@ -15,4 +15,4 @@ Here are some design artifacts devised during brainstorming sessions:
 
 2. Site Map - https://github.com/roicellaya/lemon-mart-educational/wiki/Site-Maps
 3. Entity Model - https://github.com/roicellaya/lemon-mart-educational/wiki/Entity-Model
-4. https://github.com/roicellaya/lemon-mart-educational/wiki/Mock-Ups
+4. Mock Ups - https://github.com/roicellaya/lemon-mart-educational/wiki/Mock-Ups
